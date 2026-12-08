@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arcade After Hours | Guess the Number</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="guess.js" defer></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">✦ Arcade After Hours</a><nav aria-label="Main navigation"><a aria-current="page" href="index.html">Guessing Game</a><a href="memory.html">Memory Game →</a></nav></header>
+<main class="layout"><section class="intro"><p class="eyebrow">PART A · NUMBER GUESSING</p><h1>Can you crack the secret number?</h1><p>The number is somewhere between 1 and 100. You have ten valid attempts to find it. Adaptive mode can adjust later rounds.</p></section>
+<section class="panel" aria-labelledby="game-title"><div class="panel-heading"><h2 id="game-title">Make your guess</h2><span id="clock" aria-label="Current time">--:--:--</span></div>
+<form id="guess-form" novalidate><label for="guess-input">Your number (1–100)</label><div class="input-row"><input id="guess-input" name="guess" type="number" min="1" max="100" step="1" required placeholder="Enter a whole number"><button type="submit">Guess</button></div></form>
+<p id="feedback" class="feedback" role="status" aria-live="polite">Type a number to begin.</p><div class="stats"><div><strong id="remaining">10</strong><span>Guesses left</span></div><div><strong id="wins">0</strong><span>Wins</span></div><div><strong id="rounds">0</strong><span>Rounds finished</span></div></div>
+<p class="small"><label class="inline-setting"><input type="checkbox" id="adaptive-guess" checked> Adaptive guessing difficulty</label> <span id="guess-difficulty-note"></span></p><div class="actions"><button type="button" id="new-round" class="secondary">New round</button><button type="button" id="sound-toggle" class="secondary" aria-pressed="true">Sound: on</button></div></section>
+<section class="panel"><h2>How it works</h2><p>Invalid entries do not use an attempt. Every valid guess counts, even when repeated. A completed or lost round starts a fresh mystery number.</p><a class="feature-link" href="memory.html">Continue to Part B: Memory Match →</a></section></main>
+<footer>CSC 6370 · JavaScript Assignment 04</footer></body></html>
